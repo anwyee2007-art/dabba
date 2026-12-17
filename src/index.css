@@ -1,0 +1,184 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-cream: #FAF6EE;
+  --color-cream-deep: #F1EADF;
+  --color-ink: #1F1A16;
+  --color-ink-muted: #5C5147;
+  --color-turmeric: #E09F1F;
+  --color-deep-red: #A62B21;
+  --color-earthy-orange: #C85A17;
+  --color-curry-green: #2D5A36;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FAF6EE;
+    color: #1F1A16;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes dabba-steam-rise {
+  0% {
+    transform: translateY(8px) translateX(0px) scaleX(0.95);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.48;
+  }
+  65% {
+    transform: translateY(-28px) translateX(6px) scaleX(1.1);
+    opacity: 0.25;
+  }
+  100% {
+    transform: translateY(-54px) translateX(-4px) scaleX(1.25);
+    opacity: 0;
+  }
+}
+
+@keyframes dabba-float-gentle {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(3deg);
+  }
+}
+
+@keyframes dabba-float-alt {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(7px) rotate(-4deg);
+  }
+}
+
+@keyframes dabba-spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes dabba-spin-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes dabba-scroll-line {
+  0% {
+    transform: scaleY(0);
+    transform-origin: top;
+    opacity: 0;
+  }
+  45% {
+    transform: scaleY(1);
+    transform-origin: top;
+    opacity: 1;
+  }
+  90% {
+    transform: scaleY(0);
+    transform-origin: bottom;
+    opacity: 0;
+  }
+  100% {
+    transform: scaleY(0);
+    opacity: 0;
+  }
+}
+
+@keyframes dabba-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-steam-1 {
+  animation: dabba-steam-rise 4.4s ease-out infinite;
+}
+.animate-steam-2 {
+  animation: dabba-steam-rise 5.2s ease-out 1.4s infinite;
+}
+.animate-steam-3 {
+  animation: dabba-steam-rise 4.8s ease-out 2.6s infinite;
+}
+.animate-float-gentle {
+  animation: dabba-float-gentle 5.2s ease-in-out infinite;
+}
+.animate-float-alt {
+  animation: dabba-float-alt 6.4s ease-in-out infinite;
+}
+.animate-spin-slow {
+  animation: dabba-spin-slow 46s linear infinite;
+}
+.animate-spin-reverse {
+  animation: dabba-spin-reverse 62s linear infinite;
+}
+.animate-scroll-line {
+  animation: dabba-scroll-line 2.2s ease-in-out infinite;
+}
+.animate-page-enter {
+  animation: dabba-fade-up 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-steam-1,
+  .animate-steam-2,
+  .animate-steam-3,
+  .animate-float-gentle,
+  .animate-float-alt,
+  .animate-spin-slow,
+  .animate-spin-reverse,
+  .animate-scroll-line,
+  .animate-page-enter {
+    animation: none !important;
+  }
+}
+
+.dabba-scrollbar::-webkit-scrollbar {
+  height: 6px;
+}
+.dabba-scrollbar::-webkit-scrollbar-track {
+  background: #EFE7D8;
+  border-radius: 999px;
+}
+.dabba-scrollbar::-webkit-scrollbar-thumb {
+  background: #CBBBA5;
+  border-radius: 999px;
+}
+.dabba-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #A8947C;
+}

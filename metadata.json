@@ -1,0 +1,8 @@
+{
+  "name": "DABBA — Homemade Indian Tiffin Service",
+  "description": "Freshly cooked Indian homemade meals packed in stainless-steel tiffin boxes and delivered straight to your doorstep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
